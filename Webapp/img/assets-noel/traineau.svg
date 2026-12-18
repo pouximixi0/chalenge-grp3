@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 180 70" width="180" height="70">
+<g transform="translate(10 20)" fill="#f7f2e8">
+<path d="M0 28H40C50 28 54 16 54 8H60C60 24 52 36 38 36H4Z"/>
+<path d="M-6 44H50C60 44 66 40 68 34" fill="none" stroke="#f7f2e8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M6 36V44M34 36V44" stroke="#f7f2e8" stroke-width="2"/>
+<rect x="12" y="16" width="12" height="14" rx="3" fill="#c8102e"/>
+<circle cx="18" cy="12" r="5"/>
+<path d="M13 10L18 0L23 10Z" fill="#c8102e"/>
+<path d="M28 20H46V28H28Z" fill="#e9b949"/>
+<path d="M60 14C80 10 100 12 112 16" fill="none" stroke="#e9b949" stroke-width="1.2"/>
+<g transform="translate(96 0)">
+<ellipse cx="24" cy="20" rx="16" ry="7"/>
+<path d="M12 24L6 36M18 25L16 38M30 25L34 38M36 24L44 34" stroke="#f7f2e8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M38 16L46 6" stroke="#f7f2e8" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="50" cy="5" rx="6" ry="4"/>
+<path d="M46 2L42 -8M42 -8L38 -10M42 -8L44 -14M50 1L52 -10M52 -10L56 -12" fill="none" stroke="#f7f2e8" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="55" cy="6" r="2" fill="#e2566a"/>
+</g></g>
+</svg>

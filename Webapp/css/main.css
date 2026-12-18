@@ -1,0 +1,15 @@
+@import "color.css";
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: var(--cream);
+  color: var(--text);
+}
+
+h1,
+h2 {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+.mannuscrit {
+  font-family: "Caveat", cursive;
+}

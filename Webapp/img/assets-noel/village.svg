@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 170">
+<g fill="#2b3a55">
+<polygon points="60,150 90,80 120,150"/><polygon points="70,112 90,64 110,112"/>
+<polygon points="1320,150 1350,74 1380,150"/><polygon points="1330,108 1350,58 1370,108"/>
+<polygon points="1230,150 1252,104 1274,150"/></g>
+<g fill="#2b3a55">
+<path d="M220 150V100L262 66L304 100V150Z"/><path d="M330 150V112L370 82L410 112V150Z"/>
+<path d="M600 150V92L650 54L700 92V150Z"/><rect x="676" y="52" width="12" height="26"/>
+<path d="M940 150V106L980 76L1020 106V150Z"/><path d="M1060 150V96L1106 62L1152 96V150Z"/></g>
+<g fill="#f7f2e8">
+<path d="M214 102L262 62L310 102L304 106L262 72L220 106Z"/><path d="M324 114L370 78L416 114L410 118L370 88L330 118Z"/>
+<path d="M594 94L650 50L706 94L700 98L650 60L600 98Z"/><path d="M934 108L980 72L1026 108L1020 112L980 82L940 112Z"/>
+<path d="M1054 98L1106 58L1158 98L1152 102L1106 68L1060 102Z"/></g>
+<g fill="#e9b949">
+<rect x="236" y="112" width="12" height="12" rx="1"/><rect x="276" y="112" width="12" height="12" rx="1"/>
+<rect x="362" y="120" width="16" height="16" rx="1"/>
+<rect x="620" y="104" width="14" height="14" rx="1"/><rect x="666" y="104" width="14" height="14" rx="1"/>
+<rect x="958" y="116" width="12" height="12" rx="1"/><rect x="990" y="116" width="12" height="12" rx="1"/>
+<rect x="1080" y="108" width="14" height="14" rx="1"/><rect x="1118" y="108" width="14" height="14" rx="1"/></g>
+<rect x="642" y="126" width="16" height="24" rx="1" fill="#c8102e"/>
+<path d="M0 170V146C240 132 480 152 720 140S1200 126 1440 144V170Z" fill="#f7f2e8"/>
+</svg>
