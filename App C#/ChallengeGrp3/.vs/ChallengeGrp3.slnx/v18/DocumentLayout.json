@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Utilisateur\\Documents\\Devoirs\\SLAM\\Challenge 2\\SIO2-Challenge-GRP3\\App C#\\ChallengeGrp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F20F5018-B159-5A3D-1190-4A19B02313CD}|ChallengeGrp3\\ChallengeGrp3.csproj|c:\\users\\utilisateur\\documents\\devoirs\\slam\\challenge 2\\sio2-challenge-grp3\\app c#\\challengegrp3\\challengegrp3\\stocksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F20F5018-B159-5A3D-1190-4A19B02313CD}|ChallengeGrp3\\ChallengeGrp3.csproj|solutionrelative:challengegrp3\\stocksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F20F5018-B159-5A3D-1190-4A19B02313CD}|ChallengeGrp3\\ChallengeGrp3.csproj|c:\\users\\utilisateur\\documents\\devoirs\\slam\\challenge 2\\sio2-challenge-grp3\\app c#\\challengegrp3\\challengegrp3\\catalogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F20F5018-B159-5A3D-1190-4A19B02313CD}|ChallengeGrp3\\ChallengeGrp3.csproj|solutionrelative:challengegrp3\\catalogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StocksForm.cs",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Devoirs\\SLAM\\Challenge 2\\SIO2-Challenge-GRP3\\App C#\\ChallengeGrp3\\ChallengeGrp3\\StocksForm.cs",
+              "RelativeDocumentMoniker": "ChallengeGrp3\\StocksForm.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Devoirs\\SLAM\\Challenge 2\\SIO2-Challenge-GRP3\\App C#\\ChallengeGrp3\\ChallengeGrp3\\StocksForm.cs",
+              "RelativeToolTip": "ChallengeGrp3\\StocksForm.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T22:22:17.822Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Catalogue.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\Devoirs\\SLAM\\Challenge 2\\SIO2-Challenge-GRP3\\App C#\\ChallengeGrp3\\ChallengeGrp3\\Catalogue.cs",
+              "RelativeDocumentMoniker": "ChallengeGrp3\\Catalogue.cs",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\Devoirs\\SLAM\\Challenge 2\\SIO2-Challenge-GRP3\\App C#\\ChallengeGrp3\\ChallengeGrp3\\Catalogue.cs [Conception]",
+              "RelativeToolTip": "ChallengeGrp3\\Catalogue.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T22:20:35.5Z",
+              "EditorCaption": " [Conception]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
