@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  background-color: #f7f2e8;
+  font-family: "Caveat", cursive;
+  color: #1b2433;
+}
+
+.feuille {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 50px 60px;
+  background-color: #fffdf6;
+  border: 8px double #c8102e;
+}
+
+.date {
+  text-align: right;
+  font-size: 22px;
+}
+
+h1 {
+  font-size: 48px;
+  color: #c8102e;
+}
+
+h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 22px;
+  color: #1f6b4a;
+}
+
+.message,
+li {
+  font-size: 26px;
+  line-height: 1.4;
+}
+
+.signature {
+  text-align: right;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+@media print {
+  body {
+    background-color: white;
+  }
+
+  .feuille {
+    margin: 0;
+  }
+}

@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+}
+
+.header {
+  background: var(--night);
+  color: var(--cream);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--cream);
+  text-decoration: none;
+}
+
+.logo span {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.logo img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav a {
+  padding: 12px 14px;
+  color: var(--cream);
+  text-decoration: none;
+  transition: all 0.4s ease;
+
+  border-bottom: 2px solid transparent;
+}
+.nav a:hover {
+  color: var(--gold);
+}
+
+.nav a.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+.nav a.nav-button {
+  background: var(--gold);
+  color: var(--night);
+  border-bottom: 0;
+}
+
+.nav a.nav-button:hover {
+  background-color: var(--gold-light);
+}
+
+.retour {
+  color: var(--cream);
+  text-decoration: none;
+}
+
+.retour:hover {
+  color: var(--gold);
+}

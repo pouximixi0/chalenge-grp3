@@ -1,0 +1,268 @@
+.btn {
+  display: inline-block;
+  padding: 12px 18px;
+  color: var(--night);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.eyebrow {
+  color: var(--gold-light);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 32px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.page-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.eyebrow-rouge {
+  color: var(--red);
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.footer-logo {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.footer-nav a {
+  margin: 0 10px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.footer-nav a:hover {
+  color: var(--red);
+}
+
+.card {
+  padding: 24px;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.card h3 {
+  margin: 0 0 16px;
+  font-size: 19px;
+}
+
+.petit {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.champ input,
+.enfant-form input {
+  padding: 12px;
+  font: inherit;
+  font-weight: 400;
+  border: 1.5px solid var(--border-input);
+  border-radius: 10px;
+}
+
+.deux-champs {
+  display: flex;
+  gap: 12px;
+}
+
+.deux-champs .champ {
+  flex: 1;
+}
+
+.btn-rouge {
+  background-color: var(--red);
+  color: var(--white);
+}
+
+.btn-rouge:hover {
+  background-color: var(--red-hover);
+}
+
+.btn-sombre {
+  background-color: var(--night);
+  color: var(--white);
+}
+
+.btn-blanc {
+  background-color: var(--white);
+  border: 1.5px solid var(--border-input);
+}
+
+.btn-blanc-rouge {
+  background-color: var(--white);
+  border: 1.5px solid var(--red);
+  color: var(--red-text);
+}
+
+.btn-large {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.lien-rouge {
+  color: var(--red-text);
+  font-size: 13px;
+}
+
+.message-erreur {
+  padding: 12px 16px;
+  background-color: var(--red-bg);
+  color: var(--red-dark);
+  border-radius: 10px;
+}
+
+.message-ok {
+  padding: 12px 16px;
+  background-color: var(--green-bg);
+  color: var(--green);
+  border-radius: 10px;
+}
+
+.onglets {
+  display: flex;
+  gap: 4px;
+  padding: 5px;
+  background-color: var(--border);
+  border-radius: 999px;
+}
+
+.onglets a {
+  flex: 1;
+  padding: 10px 18px;
+  white-space: nowrap;
+  text-align: center;
+  color: var(--text-muted);
+  text-decoration: none;
+  border-radius: 999px;
+}
+
+.onglets a.active {
+  background-color: var(--white);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.badge {
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+.badge-vert {
+  background-color: var(--green-bg);
+  color: var(--green);
+}
+
+.badge-jaune {
+  background-color: #fdf0c8;
+  color: #7a5a00;
+}
+
+.badge-rouge {
+  background-color: var(--red-bg);
+  color: var(--red-text);
+}
+
+.badge-bleu {
+  background-color: var(--blue-bg);
+  color: var(--blue-text);
+}
+
+.numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--night);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.petit-bouton {
+  width: 34px;
+  height: 34px;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.guirlande {
+  display: block;
+  width: 100%;
+  background-color: var(--night);
+}
+
+.bande-noel {
+  display: block;
+  width: 100%;
+}
+
+.flocon {
+  position: absolute;
+  width: 26px;
+  opacity: 0.6;
+}
+
+.sapins {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.footer-logo img {
+  width: 22px;
+  vertical-align: middle;
+  margin-right: 6px;
+}

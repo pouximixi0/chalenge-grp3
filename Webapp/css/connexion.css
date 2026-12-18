@@ -1,0 +1,58 @@
+.connexion {
+  position: relative;
+  background-color: var(--night);
+  color: var(--cream);
+  padding: 80px 0 160px;
+}
+
+.connexion-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 60px;
+}
+
+.connexion-texte {
+  flex: 1 1 400px;
+}
+
+.connexion-texte h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin: 14px 0;
+}
+
+.connexion-texte p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-light);
+}
+
+.connexion-card {
+  flex: 1 1 400px;
+  padding: 32px;
+  background-color: var(--white);
+  color: var(--text);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.connexion-card .onglets {
+  margin-bottom: 20px;
+}
+
+.connexion-card .btn {
+  margin-top: 8px;
+}
+
+.label-ligne {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+

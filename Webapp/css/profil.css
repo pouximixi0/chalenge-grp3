@@ -1,0 +1,83 @@
+.page h1 {
+  margin: 8px 0 0;
+  font-size: 44px;
+}
+
+.profil-layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.profil-gauche {
+  flex: 2 1 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profil-droite {
+  flex: 1 1 280px;
+}
+
+.droite {
+  text-align: right;
+}
+
+.centre {
+  display: block;
+  margin-top: 16px;
+  text-align: center;
+}
+
+.enfants-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.enfants-top h3 {
+  margin: 0;
+}
+
+.enfant {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.initiale {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--red-bg);
+  color: var(--red);
+  font-weight: 700;
+}
+
+.enfant-infos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.enfant-form input {
+  flex: 1;
+  min-width: 120px;
+}
+
+.enfant .btn {
+  padding: 8px 14px;
+  font-size: 14px;
+}
